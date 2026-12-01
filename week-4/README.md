@@ -50,7 +50,7 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 ## Kristile: TOP koondnumbrid
 
 1. **Müük:** 2024. aasta käive 1 470 358 €, parim kuu detsember (+54,3%).
-2. **Kliendid:** [täida]
+2. **Kliendid:** TOP 3 klienti kogukäibe järgi on Tiina Pärn Tartust (27 668,02 €, 73 tellimust), Priit Rand Pärnust (26 286,10 €, 76 tellimust) ja Kevin Org Tallinnast (23 467,13 €, 78 tellimust).
 3. **Inventuur:** Meesteriided olid suurima müügimahuga kategooria (4 121 ühikut), lasteriietel oli kõrgeim keskmine müük toote kohta (54,21 ühikut). Üks kolmest kõige kallimast aksessuaarist ei müünud üldse.
 4. **Kogu UrbanStyle:** [täida]
 
