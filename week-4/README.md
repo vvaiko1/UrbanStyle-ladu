@@ -27,7 +27,24 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 - **Tähelepanek:** kaardi päring (`sale_date >= '2024-01-01'`) annab 12 kuu asemel 21 rida, sh 7 vigast tulevikukuud (2025-12…2026-06). Lisatud ülempiir `< '2025-01-01'`.
 
 ### Roll B – Kliendigruppide analüüs
-- [täida]
+### Kokkuvõte Annale: klientide segmentatsioon (VIP > 3000 €, Regular > 1028 €)
+
+**Segmendid**
+- **VIP:** 44 klienti, keskmine käive 9 916 €
+- **Regular:** 856 klienti, keskmine käive 1 583 €
+- **Uus:** 1651 klienti, keskmine käive 504 €
+
+**Asukoht**
+- VIP-kliente on kõige rohkem Tallinnas (18), Pärnus (8) ja Tartus (7).
+- Järgnevad Viljandi ja Jõhvi (mõlemas 3).
+
+**Mida Kristile raporteerida**
+- VIP-segment on kõige väiksem (44 klienti), aga selle keskmine käive on mitmekordne Regular- ja Uue segmendi omast.
+- Uus segment on suurim grupp (1651 klienti), kus keskmine käive on madalaim.
+
+**Soovitused**
+- Kaasa VIP-d personaalsetesse pakkumistesse ja lojaalsusprogrammi.
+- Suuna Uue segmendi klientidele korduvostu kampaaniad.
 
 ### Roll C – Inventuuristatistika
 
