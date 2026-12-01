@@ -79,7 +79,7 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 | Fail | Sisu |
 |------|------|
 | [week4_roll_a_myyk_aggregation.sql](week4_roll_a_myyk_aggregation.sql) | Roll A – müügi koondandmed (Vaiko Vainola) |
-| [täida] | Roll B – kliendigruppide analüüs (Gertrud Kaupmees) |
+| [week4 roll b kliendid aggregation.sql](https://github.com/vvaiko1/UrbanStyle-ladu/blob/main/week-4/week4_roll_b_kliendid_aggregation.sql) | Roll B – kliendigruppide analüüs (Gertrud Kaupmees) |
 | [week4_roll_c_aggregation.sql](week4_roll_c_aggregation.sql) | Roll C – inventuuristatistika (Sten Tomingas) |
 
 Iga liikme individuaalsed päringud on tema isiklikus portfoolios.
