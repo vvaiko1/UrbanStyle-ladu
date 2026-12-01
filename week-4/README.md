@@ -68,6 +68,6 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 |------|------|
 | [week4_roll_a_myyk_aggregation.sql](week4_roll_a_myyk_aggregation.sql) | Roll A – müügi koondandmed (Vaiko Vainola) |
 | [täida] | Roll B – kliendigruppide analüüs (Gertrud Kaupmees) |
-| [täida] | Roll C – inventuuristatistika (Sten Tomingas) |
+| [week4_roll_c_aggregation.sql](week4_roll_c_aggregation.sql) | Roll C – inventuuristatistika (Sten Tomingas) |
 
 Iga liikme individuaalsed päringud on tema isiklikus portfoolios.
