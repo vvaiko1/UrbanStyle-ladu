@@ -38,13 +38,9 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 - VIP-kliente on kõige rohkem Tallinnas (18), Pärnus (8) ja Tartus (7).
 - Järgnevad Viljandi ja Jõhvi (mõlemas 3).
 
-**Mida Kristile raporteerida**
+**Oluline**
 - VIP-segment on kõige väiksem (44 klienti), aga selle keskmine käive on mitmekordne Regular- ja Uue segmendi omast.
 - Uus segment on suurim grupp (1651 klienti), kus keskmine käive on madalaim.
-
-**Soovitused**
-- Kaasa VIP-d personaalsetesse pakkumistesse ja lojaalsusprogrammi.
-- Suuna Uue segmendi klientidele korduvostu kampaaniad.
 
 ### Roll C – Inventuuristatistika
 
@@ -66,6 +62,9 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 [täida meeskonnaga]
 
 ## Soovitus Annale ja Kristile
+
+- Kaasa VIP-d personaalsetesse pakkumistesse ja lojaalsusprogrammi.
+- Suuna Uue segmendi klientidele korduvostu kampaaniad.
 
 [täida meeskonnaga]
 
