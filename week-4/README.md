@@ -56,7 +56,7 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 
 ## Suurim üllatus
 
-[täida meeskonnaga]
+Lasteriietel on madalaim hind ja käive, kuid kõrgeim müük toote kohta (54 ühikut) – need müüvad hästi, lihtsalt odavalt.
 
 ## Soovitus Annale ja Kristile
 
