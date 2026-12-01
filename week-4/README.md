@@ -48,7 +48,7 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 - **Lasteriietel oli kõrgeim keskmine müük toote kohta** – 54,21 ühikut, kuigi kategooria keskmine hind oli madalaim (85,30 €).
 - **Jalanõudel oli kõrgeim keskmine tootehind** – 214,10 €.
 - **Aksessuaaride müügimaht oli väikseim** – 3 231 ühikut.
-- **Tähelepanek:** üks kolmest kõige kallimast aksessuaarist ei müünud üldse (0 ühikut), mistõttu tasub selle toote nõudlust ja hinnastust uurida.
+- **Tähelepanek:** üks kolmest kõige kallimast aksessuaarist (Kerge siidine nahkkindad) ei müünud üldse (0 ühikut), mistõttu tasub selle toote nõudlust ja hinnastust uurida.
 
 ## Kristile: TOP koondnumbrid
 
