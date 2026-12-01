@@ -63,7 +63,6 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 
 ## Soovitus Annale ja Kristile
 
-- Kaasa VIP-d personaalsetesse pakkumistesse ja lojaalsusprogrammi.
 - Suuna Uue segmendi klientidele korduvostu kampaaniad.
 
 [täida meeskonnaga]
