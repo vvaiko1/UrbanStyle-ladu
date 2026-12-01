@@ -24,7 +24,7 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 - **Parim kuu oli detsember** (550 tellimust, 170 623 €, +54,3% novembrist), nõrgim jaanuar (85 619 €).
 - **Suurim langus oli septembris** (−24,6%) – pärast suvehooaega, mil käive püsis ~145 000 € kuus.
 - **Jalanõud ja meesterõivad toovad kokku 52% käibest** (774 035 € + 749 799 €); lasteriided on väikseim kategooria (305 844 €).
-- **Andmelõks:** kaardi päring (`sale_date >= '2024-01-01'`) annab 12 kuu asemel 21 rida, sh 7 vigast tulevikukuud (2025-12…2026-06). Lisatud ülempiir `< '2025-01-01'`.
+- **Tähelepanek:** kaardi päring (`sale_date >= '2024-01-01'`) annab 12 kuu asemel 21 rida, sh 7 vigast tulevikukuud (2025-12…2026-06). Lisatud ülempiir `< '2025-01-01'`.
 
 ### Roll B – Kliendigruppide analüüs
 - [täida]
@@ -62,7 +62,7 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 | Fail | Sisu |
 |------|------|
 | [week4_roll_a_myyk_aggregation.sql](week4_roll_a_myyk_aggregation.sql) | Roll A – müügi koondandmed (Vaiko Vainola) |
-| [täida] | Roll B – kliendigruppide analüüs ([täida]) |
-| [täida] | Roll C – inventuuristatistika ([täida]) |
+| [täida] | Roll B – kliendigruppide analüüs (Gertrud Kaupmees) |
+| [täida] | Roll C – inventuuristatistika (Sten Tomingas) |
 
 Iga liikme individuaalsed päringud on tema isiklikus portfoolios.
