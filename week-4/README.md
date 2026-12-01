@@ -30,13 +30,18 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 - [täida]
 
 ### Roll C – Inventuuristatistika
-- [täida]
+
+- **Meesteriided olid suurima müügimahuga kategooria** – 4 121 müüdud ühikut.
+- **Lasteriietel oli kõrgeim keskmine müük toote kohta** – 54,21 ühikut, kuigi kategooria keskmine hind oli madalaim (85,30 €).
+- **Jalanõudel oli kõrgeim keskmine tootehind** – 214,10 €.
+- **Aksessuaaride müügimaht oli väikseim** – 3 231 ühikut.
+- **Tähelepanek:** üks kolmest kõige kallimast aksessuaarist ei müünud üldse (0 ühikut), mistõttu tasub selle toote nõudlust ja hinnastust uurida.
 
 ## Kristile: TOP koondnumbrid
 
 1. **Müük:** 2024. aasta käive 1 470 358 €, parim kuu detsember (+54,3%).
 2. **Kliendid:** [täida]
-3. **Inventuur:** [täida]
+3. **Inventuur:** Meesteriided olid suurima müügimahuga kategooria (4 121 ühikut), lasteriietel oli kõrgeim keskmine müük toote kohta (54,21 ühikut). Üks kolmest kõige kallimast aksessuaarist ei müünud üldse.
 4. **Kogu UrbanStyle:** [täida]
 
 ## Suurim üllatus
