@@ -13,8 +13,8 @@ Iga meeskonnaliige koostas oma domeeni koondnumbrid, kasutades `GROUP BY`, `HAVI
 | Roll | Ülesanne | Tööriistad | Liige |
 |------|----------|------------|-------|
 | A | Müügi koondandmed: kuud, kategooriad, kuised trendid | GROUP BY, HAVING, CTE + LAG() | Vaiko Vainola |
-| B | Kliendigruppide analüüs: segmendid, TOP kliendid | CTE, CASE WHEN, HAVING | [täida] |
-| C | Inventuuristatistika: kategooriad, müüdud vs laos | GROUP BY, HAVING, ROW_NUMBER() | [täida] |
+| B | Kliendigruppide analüüs: segmendid, TOP kliendid | CTE, CASE WHEN, HAVING | Gertrud Kaupmees |
+| C | Inventuuristatistika: kategooriad, müüdud vs laos | GROUP BY, HAVING, ROW_NUMBER() | Sten Tomingas |
 
 ## Peamised leiud
 
