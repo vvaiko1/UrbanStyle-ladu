@@ -60,7 +60,7 @@ Lasteriietel on madalaim hind ja käive, kuid kõrgeim müük toote kohta (54 ü
 
 ## Soovitus Annale ja Kristile
 
-- Suuna Uue segmendi klientidele korduvostu kampaaniad.
+Suuna Uue segmendi klientidele korduvostu kampaaniad.
 
 ## Puuduvad andmed
 
