@@ -105,4 +105,3 @@ WHERE segment = 'VIP'
 GROUP BY city
 ORDER BY vip_kliente DESC
 
---4.
