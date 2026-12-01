@@ -66,7 +66,7 @@ Lasteriietel on madalaim hind ja käive, kuid kõrgeim müük toote kohta (54 ü
 
 ## Puuduvad andmed
 
-[täida meeskonnaga]
+Usaldusväärne laoseis puudub: 3. nädala laoväljavõttes on negatiivseid ja ebareaalselt suuri koguseid ning see on vaid üks hetkeseis – seetõttu ei saa hinnata, kas kuised müügikõikumised olid seotud laovarudega.
 
 ## Demo kokkuvõte
 
