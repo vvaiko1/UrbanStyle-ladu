@@ -68,9 +68,9 @@ Usaldusväärne laoseis puudub: 3. nädala laoväljavõttes on negatiivseid ja e
 
 ## Demo kokkuvõte
 
-- **Peamine järeldus:** [täida]
-- **Mis otsus muutuks:** [täida]
-- **Mis üllatas:** [täida]
+- **Peamine järeldus:** 2024 käive oli 1,47 mln € ja müük on hooajaline – parim kuu detsember (+54,3%), suurim langus september (−24,6%).
+- **Mis otsus muutuks:** suuna Uue segmendi klientidele (1 651 klienti) korduvostu kampaaniad; kaalu lasteriiete hinnatõstmist.
+- **Mis üllatas:** lasteriided on odavaimad, kuid neil on kõrgeim müük toote kohta (54 ühikut).
 
 ## Failid
 
