@@ -76,6 +76,7 @@ Usaldusväärne laoseis puudub: 3. nädala laoväljavõttes on negatiivseid ja e
 
 | Fail | Sisu |
 |------|------|
+| [Google Slides](https://docs.google.com/presentation/d/1aJBgmlg3Ey1DF9zxJUz5Y43_s9pUyKRKmkarUm_Xr18/edit) | Meeskonna ühine slaid |
 | [week4_roll_a_myyk_aggregation.sql](week4_roll_a_myyk_aggregation.sql) | Roll A – müügi koondandmed (Vaiko Vainola) |
 | [week4 roll b kliendid aggregation.sql](https://github.com/vvaiko1/UrbanStyle-ladu/blob/main/week-4/week4_roll_b_kliendid_aggregation.sql) | Roll B – kliendigruppide analüüs (Gertrud Kaupmees) |
 | [week4_roll_c_aggregation.sql](week4_roll_c_aggregation.sql) | Roll C – inventuuristatistika (Sten Tomingas) |
