@@ -19,7 +19,11 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 ## Peamised leiud
 
 ### Roll A – CEO dashboard (Kristi)
-- [täida]
+- **Kogumüügitulu:** ligikaudu 2,90 miljonit eurot perioodil 01.01.2023–28.02.2025.
+- **Klientide arv:** andmebaasis on kokku 3 150 registreeritud klienti, kellest 2 551 on teinud vähemalt ühe ostu. 599 klienti ei ole veel ostu sooritanud.
+- **Müügitulu kasv:** 2024. aasta müügitulu kasvas võrreldes 2023. aastaga ligikaudu 19,1%.
+- **Müügitulu trend:** 2024. aastal oli müügitulu suurem kui 2023. aastal. Tugevamad müügikuud olid suvel ja detsembris, aasta algus oli nõrgem.
+- **Andmete kvaliteet:** pärast 2025. aasta veebruari esines andmetes ebatavaliselt suuri langusi, mistõttu jäeti hilisem periood analüüsist välja.
 
 ### Roll B – Marketing dashboard (Anna)
 - **Pood toob 2/3 müügitulust:** pood 1,90 M € (65,4 %) ja 2 277 klienti, online 1,00 M € (34,6 %) ja 1 704 klienti.
@@ -62,7 +66,8 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 
 | Fail | Sisu |
 |------|------|
-| [täida] | Roll A – CEO dashboard (Sten Tomingas) |
+| urbanstyle_week5_dashboard_sten_CEO.pbix | Roll A – CEO dashboard (Sten Tomingas) |
+| urbanstyle_week5_dashboard_sten_CEO.png | Roll A – dashboard'i ekraanipilt (Sten Tomingas) |
 | [week5_roll_b_turundus.sql](week5_roll_b_turundus.sql) | Roll B – turundusdashboard'i päringud (Vaiko Vainola) |
 | [urbanstyle_week5_dashboard_vaiko.png](urbanstyle_week5_dashboard_vaiko.png) | Roll B – dashboard'i ekraanipilt (Vaiko Vainola) |
 | [täida] | Roll C – operations dashboard + koondvaade (Gertrud Kaupmees) |
