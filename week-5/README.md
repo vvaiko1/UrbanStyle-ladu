@@ -12,9 +12,9 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 
 | Roll | Stakeholder | Küsimus | Tööriist | Liige |
 |------|-------------|---------|----------|-------|
-| A | Kristi (CEO) | „Kas me kasvame?“ | [täida] | Sten Tomingas |
+| A | Kristi (CEO) | „Kas me kasvame?“ | Power BI | Sten Tomingas |
 | B | Anna (turundus) | „Kas turundus töötab?“ | Power BI | Vaiko Vainola |
-| C | Liis (operatsioonid) + koondvaade | „Kas meil on piisavalt kaupa?“ | [täida] | Gertrud Kaupmees |
+| C | Liis (operatsioonid) + koondvaade | „Kas meil on piisavalt kaupa?“ | Power BI | Gertrud Kaupmees |
 
 ## Peamised leiud
 
@@ -28,7 +28,10 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 2023. aasta uute klientide arv on üle hinnatud, sest andmed algavad 01.2023.
 
 ### Roll C – Operations dashboard (Liis) + koondvaade
-- [täida]
+- Asukohtade lõikes müügist Tallinn moodustab 38% müügist ja Online 35% müügist, mis on mõlemad suuremad kui Pärnu ja Tartu müük perioodil kokku.  
+- Hetke laoseisud näitavad, et laovarude suurusjärgud ei ole korrelatsioonis tavapärase top müüdavate kategooriate struktuuriga.
+- Analüüs viitab laste riiete suurele laoseisule, mis müükgist on kõige väiksem osa.
+- Naisteriiete osakaal laos on oluliselt väiksem, kuigi nende osakaal müüdavatest toodetest on suhteliselt suur.
 
 ## Koondvaade (investoritele)
 
@@ -36,16 +39,18 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 
 ## Suurim üllatus
 
-[täida meeskonnaga]
+- Pärnu ja Tartu füüsiliste poodid osakaal müügist on väga väikesed.
+- Laste riiete laoseis on suur, kuigi müügitulu nendelt on väikseim.
 
 ## Soovitus Kristile
 
-[täida meeskonnaga]
+- Arvestades, et suurima käibega kliendid on meil varasema info põhjal Pärnust on kindlasti potensiaalikas antud turgudel laieneda ja end aktiivsemalt turundada.
+- Kalkuleerida laste riiete müügi kasumlikkus arvestades nende käitlemise kulusid, kas oleks asjakohane hindu tõsta või nende laoseisu vähendad. 
 
 ## Puuduvad andmed
 
 - Kampaania- ja reklaamikulud puuduvad – turunduse ROI-d ega kliendihankimise kulu ei saa arvutada (roll B).
-- [lisa teiste rollide puudujäägid]
+- Teostada laovarudes seisvate toodete ja toodete kasumlikkuse analüüs detailsemal tasemel, et effektiivselt laopindu kautada. 
 
 ## Demo kokkuvõte
 
