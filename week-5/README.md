@@ -12,13 +12,13 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 
 | Roll | Stakeholder | Küsimus | Tööriist | Liige |
 |------|-------------|---------|----------|-------|
-| A | Kristi (CEO) | „Kas me kasvame?“ | [täida] | [täida] |
+| A | Kristi (CEO) | „Kas me kasvame?“ | [täida] | Sten Tomingas |
 | B | Anna (turundus) | „Kas turundus töötab?“ | Power BI | Vaiko Vainola |
-| C | Liis (operatsioonid) + koondvaade | „Kas meil on piisavalt kaupa?“ | [täida] | [täida] |
+| C | Liis (operatsioonid) + koondvaade | „Kas meil on piisavalt kaupa?“ | [täida] | Gertrud Kaupmees |
 
 ## Peamised leiud
 
-### Roll A – CEO dashboard
+### Roll A – CEO dashboard (Kristi)
 - [täida]
 
 ### Roll B – Marketing dashboard (Anna)
@@ -57,9 +57,9 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 
 | Fail | Sisu |
 |------|------|
-| [täida] | Roll A – CEO dashboard ([nimi]) |
+| [täida] | Roll A – CEO dashboard (Sten Tomingas) |
 | [week5_roll_b_turundus.sql](week5_roll_b_turundus.sql) | Roll B – turundusdashboard'i päringud (Vaiko Vainola) |
 | [urbanstyle_week5_dashboard_vaiko.png](urbanstyle_week5_dashboard_vaiko.png) | Roll B – dashboard'i ekraanipilt (Vaiko Vainola) |
-| [täida] | Roll C – operations dashboard + koondvaade ([nimi]) |
+| [täida] | Roll C – operations dashboard + koondvaade (Gertrud Kaupmees) |
 
 Iga liikme dashboard'i fail (.pbix / app.py) ja täielik kirjeldus on tema isiklikus portfoolios.
