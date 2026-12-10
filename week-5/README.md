@@ -25,7 +25,7 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 - **Pood toob 2/3 müügitulust:** pood 1,90 M € (65,4 %) ja 2 277 klienti, online 1,00 M € (34,6 %) ja 1 704 klienti.
 - **Kanalid täiendavad teineteist:** kanalite klientide summa (3 981) on suurem kui ostjate arv (2 551) – paljud ostavad mõlemas kanalis.
 - **Alates 2024. aastast lisandub ~57 uut klienti kuus**, kuid trend on langev (~67 → ~51 → ~42 kuus).
-- 2023. aasta uute klientide arv on üle hinnatud, sest andmed algavad 01.2023.
+- **2023. aasta uute klientide arv on üle hinnatud, sest andmed algavad 01.2023.
 
 ### Roll C – Operations dashboard (Liis) + koondvaade
 - [täida]
