@@ -1,0 +1,65 @@
+# Nädal 5: Visualiseerimise disain – stakeholder'ite dashboard'id
+
+**Meeskond:** UrbanStyle-ladu  |  **Tegelased:** Kristi Tamm (CEO), Anna Mets (turundusjuht), Liis Koppel (operatsioonide juht)
+
+## Ülesanne
+
+Kristi Tamm: *„Investorid tulevad. Ma tahan ühte lehte, mis ütleb mulle kõik. Aga Anna tahab detaile. Liis tahab teist asja. AIDAKE!“*
+
+Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnaliige tegi dashboard'i ühele stakeholder'ile ja lõpuks panime kokku investorite koondvaate. Kõik numbrid põhinevad puhastatud andmetel (sales 10 118 rida; dashboard'idel kuupäevad kuni 28.02.2025).
+
+## Rollid
+
+| Roll | Stakeholder | Küsimus | Tööriist | Liige |
+|------|-------------|---------|----------|-------|
+| A | Kristi (CEO) | „Kas me kasvame?“ | [täida] | [täida] |
+| B | Anna (turundus) | „Kas turundus töötab?“ | Power BI | Vaiko Vainola |
+| C | Liis (operatsioonid) + koondvaade | „Kas meil on piisavalt kaupa?“ | [täida] | [täida] |
+
+## Peamised leiud
+
+### Roll A – CEO dashboard
+- [täida]
+
+### Roll B – Marketing dashboard (Anna)
+- **Pood toob 2/3 müügitulust:** pood 1,90 M € (65,4 %) ja 2 277 klienti, online 1,00 M € (34,6 %) ja 1 704 klienti.
+- **Kanalid täiendavad teineteist:** kanalite klientide summa (3 981) on suurem kui ostjate arv (2 551) – paljud ostavad mõlemas kanalis.
+- **Alates 2024. aastast lisandub ~57 uut klienti kuus**, kuid trend on langev (~67 → ~51 → ~42 kuus).
+- 2023. aasta uute klientide arv on üle hinnatud, sest andmed algavad 01.2023.
+
+### Roll C – Operations dashboard (Liis) + koondvaade
+- [täida]
+
+## Koondvaade (investoritele)
+
+[Lisa koondvaate ekraanipilt või link Google Slide'ile]
+
+## Suurim üllatus
+
+[täida meeskonnaga]
+
+## Soovitus Kristile
+
+[täida meeskonnaga]
+
+## Puuduvad andmed
+
+- Kampaania- ja reklaamikulud puuduvad – turunduse ROI-d ega kliendihankimise kulu ei saa arvutada (roll B).
+- [lisa teiste rollide puudujäägid]
+
+## Demo kokkuvõte
+
+- **Peamine järeldus:** [täida]
+- **Mis otsus muutuks:** [täida]
+- **Mis üllatas:** [täida]
+
+## Failid
+
+| Fail | Sisu |
+|------|------|
+| [täida] | Roll A – CEO dashboard ([nimi]) |
+| [week5_roll_b_turundus.sql](week5_roll_b_turundus.sql) | Roll B – turundusdashboard'i päringud (Vaiko Vainola) |
+| [urbanstyle_week5_dashboard_vaiko.png](urbanstyle_week5_dashboard_vaiko.png) | Roll B – dashboard'i ekraanipilt (Vaiko Vainola) |
+| [täida] | Roll C – operations dashboard + koondvaade ([nimi]) |
+
+Iga liikme dashboard'i fail (.pbix / app.py) ja täielik kirjeldus on tema isiklikus portfoolios.
