@@ -34,7 +34,7 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 ### Roll C – Operations dashboard (Liis) + koondvaade
 - Asukohtade lõikes müügist Tallinn moodustab 38% müügist ja Online 35% müügist, mis on mõlemad suuremad kui Pärnu ja Tartu müük perioodil kokku.  
 - Hetke laoseisud näitavad, et laovarude suurusjärgud ei ole korrelatsioonis tavapärase top müüdavate kategooriate struktuuriga.
-- Analüüs viitab laste riiete suurele laoseisule, mis müükgist on kõige väiksem osa.
+- Analüüs viitab laste riiete suurele laoseisule, mis müükgist on kõige väiksem osa (odavad tooted).
 - Naisteriiete osakaal laos on oluliselt väiksem, kuigi nende osakaal müüdavatest toodetest on suhteliselt suur.
 
 ## Koondvaade (investoritele)
