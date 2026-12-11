@@ -39,7 +39,7 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 
 ## Koondvaade (investoritele)
 
-[Lisa koondvaate ekraanipilt või link Google Slide'ile]
+[Google slide](https://docs.google.com/presentation/d/1med6Z3s4qsx3J2q0_on8OumsBJYs0gM_hfPyP_L2VBU/edit?slide=id.p1#slide=id.p1)
 
 ## Suurim üllatus
 
