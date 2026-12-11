@@ -70,6 +70,6 @@ Kolm stakeholder'it vajavad erinevat vaadet samadele andmetele. Iga meeskonnalii
 | [urbanstyle_week5_dashboard_sten_CEO.png](https://github.com/vvaiko1/UrbanStyle-ladu/blob/main/week-5/urbanstyle_week5_dashboard_sten_CEO.png) | Roll A – dashboard'i ekraanipilt |
 | [week5_roll_b_turundus.sql](week5_roll_b_turundus.sql) | Roll B – turundusdashboard'i päringud (Vaiko Vainola) |
 | [urbanstyle_week5_dashboard_vaiko.png](urbanstyle_week5_dashboard_vaiko.png) | Roll B – dashboard'i ekraanipilt (Vaiko Vainola) |
-| [täida] | Roll C – operations dashboard + koondvaade (Gertrud Kaupmees) |
+| [urbanstyle_week5_dashboard_gertrud.png](urbanstyle_week5_dashboard_gertrud.png) | Roll C – operations dashboard + koondvaade (Gertrud Kaupmees) |
 
 Iga liikme dashboard'i fail (.pbix / app.py) ja täielik kirjeldus on tema isiklikus portfoolios.
