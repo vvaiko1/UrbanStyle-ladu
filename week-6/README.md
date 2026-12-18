@@ -28,7 +28,7 @@ Iga meeskonnaliige viimistles oma Nädal 5 dashboard'i ühe asukoha looks: juhti
 
 ## Peamised leiud
 
-### Roll A – Tallinn + E-pood (Gertrud)
+### Roll A – Tallinn (Gertrud)
 - [täida]
 
 ### Roll B – Tartu (Sten)
