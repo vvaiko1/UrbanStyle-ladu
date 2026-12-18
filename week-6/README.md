@@ -12,7 +12,7 @@ Iga meeskonnaliige viimistles oma Nädal 5 dashboard'i ühe asukoha looks: juhti
 
 | Roll | Asukoht | Tööriist | Liige |
 |------|---------|----------|-------|
-| A | Tallinna kauplus + E-pood | Power BI | Gertrud Kaupmees |
+| A | Tallinna kauplus | Power BI | Gertrud Kaupmees |
 | B | Tartu kauplus | Power BI | Sten Tomingas |
 | C | Pärnu kauplus | Power BI | Vaiko Vainola |
 
