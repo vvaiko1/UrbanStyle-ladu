@@ -66,6 +66,9 @@ UrbanStyle kasvas 2024. aastal 19,1%, kuid kasv on ebaühtlane: e-pood kasvab ki
 
 | Fail | Sisu |
 |------|------|
+| [urbanstyle_week6_dashboard_gertrud.webp](urbanstyle_week6_dashboard_gertrud.webp) | Roll A – Tallinna dashboard (Gertrud Kaupmees) |
+| [tartu_dashboard_screenshot.png](tartu_dashboard_screenshot.png) | Roll B – Tartu dashboard (Sten Tomingas) |
 | [week6_parnu_dashboard_vaiko.png](week6_parnu_dashboard_vaiko.png) | Roll C – Pärnu dashboard (Vaiko Vainola) |
+| [urbanstyle_week6_tartu_dashboard_sten.pbix](urbanstyle_week6_tartu_dashboard_sten.pbix) | Roll B – Tartu Power BI fail (Sten Tomingas) |
 
 Iga liikme dashboard'i fail (.pbix), andmelugu ja juhtide kokkuvõte on tema isiklikus portfoolios.
